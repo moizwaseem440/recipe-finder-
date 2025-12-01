@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Recipe Finder</title>
+  <meta name="description" content="Recipe Finder — search meals via TheMealDB API. Premium black & yellow theme." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css" />
+ 
+</head>
+<body>
+<main class="app">
+   <header class="header">
+    <div class="brand">
+      <h1>Recipe Finder</h1>
+         <p class="tag">Search. Cook. Enjoy. </p>
+    </div>
+ <div class="controls">
+    <label for="search" class="sr-only">Search recipes</label>
+    <div class="search-wrap">
+    <input id="search" placeholder="Search for a recipe (e.g., Arrabiata, Chicken, Beef)..." autocomplete="off" />
+         <button id="searchBtn" aria-label="Search recipes">
+            <i class="bi bi-search"></i> Search
+       </button>
+   </div>
+ </div>
+</header>
+
+<section class="info">
+ <div class="chips">
+    <button class="chip">Chicken</button>
+    <button class="chip">Beef</button>
+    <button class="chip">Pasta</button>
+    <button class="chip">Vegan</button>
+    <button class="chip">Dessert</button>
+</div>
+    <p class="help">Tip: click a chip to search quickly. You can also search by ingredient or meal name.</p>
+</section>
+
+<section id="results" class="results" aria-live="polite">
+</section>
+
+<section id="empty" class="empty hidden">
+ <div class="empty-card">
+  <h2>No recipes found</h2>
+   <p>Try another search or browse the chips above.</p>
+</div>
+</section>
+
+    
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-action="close"></div>
+    <div class="modal-card" role="document">
+    <div class="modal-header">
+    <h2 id="modalTitle"></h2>
+</div>
+    <div id="modalContent" class="modal-content">
+</div>
+</div>
+</div>
+
+    
+<div id="spinner" class="spinner hidden" aria-hidden="true">
+<div class="dot-pulse"></div>
+</div>
+<footer class="footer">
+    <p>Designed By Moiz Waseem And Power By <strong>TheMealDB</strong> • <a href="https://www.themealdb.com/" target="_blank" rel="noopener">API</a></p>
+</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
